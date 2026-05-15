@@ -3,7 +3,7 @@ export async function onRequest(context) {
     const requestUrl = new URL(request.url);
 
     // 从环境变量或固定配置读取目标站
-    const TARGET = 'https://www.google.com';
+    const TARGET = 'https://www.github.com';
 
     // 直接把当前路径拼到目标站上
     const targetUrl = TARGET + requestUrl.pathname + requestUrl.search;
